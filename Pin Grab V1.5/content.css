@@ -1,0 +1,11 @@
+/* Pin Grab: outline on selected pins */
+img.pg-selected {
+  outline: 4px solid #2f6bff !important;
+  outline-offset: -4px !important;
+  filter: brightness(0.85);
+}
+/* Pins already sent in a sheet: faded so you don't pick them twice */
+img.pg-copied {
+  opacity: 0.4 !important;
+  filter: grayscale(0.6);
+}
